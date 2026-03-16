@@ -10,6 +10,8 @@
 // @grant        GM_xmlhttpRequest
 // @connect      script.google.com
 // @connect      script.googleusercontent.com
+// @updateURL    https://raw.githubusercontent.com/brbhr385/TM_SCRIPTS/refs/heads/main/TechoBot_AW_V6_5.js
+// @downloadURL  https://raw.githubusercontent.com/brbhr385/TM_SCRIPTS/refs/heads/main/TechoBot_AW_V6_5.js
 // @run-at       document-idle
 // ==/UserScript==
 
